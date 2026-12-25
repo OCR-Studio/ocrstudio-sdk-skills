@@ -1,0 +1,13 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ocrstudio",
+  "description": "OCR Studio plugins for Claude Code.",
+  "owner": { "name": "OCR Studio" },
+  "plugins": [
+    {
+      "name": "ocrstudio-sdk",
+      "source": "./",
+      "description": "Agent skill for integrating the OCR Studio SDK into applications on any platform and binding."
+    }
+  ]
+}

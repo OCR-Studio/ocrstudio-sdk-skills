@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- OCRSTUDIO_SDK_DIR environment variable (or -p:OcrStudioSdkDir=...) must point to OCRStudioSDK-Ubuntu or -Windows -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>disable</Nullable>
+    <OcrStudioSdkDir Condition="'$(OcrStudioSdkDir)' == ''">$(OCRSTUDIO_SDK_DIR)</OcrStudioSdkDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(OcrStudioSdkDir)/bindings/csharp/csocrstudiosdk/*.cs" Link="OcrStudio/%(Filename)%(Extension)" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(OS)' == 'Windows_NT'">
+    <None Include="$(OcrStudioSdkDir)/bin/csocrstudiosdk.dll;$(OcrStudioSdkDir)/bin/ocrstudiosdk.dll"
+          CopyToOutputDirectory="PreserveNewest" Link="%(Filename)%(Extension)" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(OS)' != 'Windows_NT'">
+    <None Include="$(OcrStudioSdkDir)/bin/csocrstudiosdk.so;$(OcrStudioSdkDir)/bin/libocrstudiosdk.so"
+          CopyToOutputDirectory="PreserveNewest" Link="%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

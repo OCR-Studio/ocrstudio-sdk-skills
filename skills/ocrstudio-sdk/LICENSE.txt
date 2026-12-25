@@ -1,0 +1,19 @@
+OCR Studio SDK Agent Skills License
+
+Copyright (c) 2026 OCR Studio L.L.C-FZ. All rights reserved.
+
+1. Permitted use. You may download, copy and install the files in this package (the "Skills") on your own
+   computers and in your own software projects, and use them with AI coding tools, to integrate the OCR Studio SDK.
+   You may share unmodified copies within your organization, provided this license is included.
+
+2. No modification. You may not modify, adapt, translate or create derivative works of the Skills. Changes made
+   automatically by installation tools (for example, installation metadata added to SKILL.md) are not modification.
+
+3. No rights to the SDK. This license does not grant any license or other right to the OCR Studio SDK, its
+   libraries, configuration files, signatures or documentation. Use of the SDK is governed solely by your separate
+   license agreement with OCR Studio.
+
+4. No warranty. The Skills are provided "as is", without warranty of any kind. OCR Studio is not liable for any
+   damages arising from their use.
+
+5. Termination. This license ends automatically if you break its terms. You must then delete all copies of the Skills.

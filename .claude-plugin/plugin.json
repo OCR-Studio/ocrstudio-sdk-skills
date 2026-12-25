@@ -1,0 +1,9 @@
+{
+  "name": "ocrstudio-sdk",
+  "version": "1.0.0",
+  "description": "Agent skill for integrating the OCR Studio SDK (ID document recognition, face matching, liveness, RFID/NFC checks) into applications on any platform and binding.",
+  "author": { "name": "OCR Studio" },
+  "homepage": "https://github.com/OCR-Studio/ocrstudio-sdk-skills",
+  "repository": "https://github.com/OCR-Studio/ocrstudio-sdk-skills",
+  "keywords": ["ocr-studio", "ocrstudiosdk", "id-documents", "kyc", "mrz", "sdk-integration"]
+}
